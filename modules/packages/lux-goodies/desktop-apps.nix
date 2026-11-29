@@ -3,7 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     kitty
-    firefox brave   
+    firefox brave-origin   
     vscode-fhs
     imagemagick
     libnotify   

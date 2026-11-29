@@ -22,6 +22,8 @@
 	moonlight-qt
 	unstable.noctalia
     rclone
+	gradia
+	unstable.brave-origin
 
 # CLI    
     megacmd

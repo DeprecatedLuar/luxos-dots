@@ -18,6 +18,7 @@
     ../vimsanity
     ../services/tailscale
     ../services/tailsocks
+    ../services/waydroid.nix
     ../desktop/greeters/ly.nix
     ../packages/obs.nix
     ../packages/speedread

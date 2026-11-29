@@ -17,6 +17,8 @@
     micro
     mosh
     starship
+    glib  # gio
+    lf
   ];
 
   environment.shellAliases = {
