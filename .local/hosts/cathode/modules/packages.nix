@@ -21,6 +21,8 @@
 	anki
 	easyeffects
 	gradia
+    kdePackages.kdenlive
+	anydesk
 	
 # CLI
     whisper-cpp
