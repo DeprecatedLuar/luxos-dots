@@ -11,7 +11,7 @@
     qpwgraph
     cool-retro-term
     swayimg
-    zapzap
+    unstable.zapzap
     telegram-desktop
     hydralauncher   
     unstable.atlauncher unstable.xwayland-satellite unstable.libxkbcommon unstable.libxrender
@@ -23,6 +23,8 @@
 	gradia
     kdePackages.kdenlive
 	anydesk
+
+	brave
 	
 # CLI
     whisper-cpp
