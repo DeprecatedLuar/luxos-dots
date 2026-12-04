@@ -3,7 +3,7 @@
   imports = [
     ../packages/lux-goodies/gaming.nix
     ../devices/laptop
-    ../desktop/compositors/hyprland.nix
+    ../desktop/compositors/hyprland
 #    ../desktops/xfce.nix
     ../packages/lux-goodies/desktop-apps.nix
     ../packages/lux-goodies/modern-unix.nix

@@ -3,7 +3,7 @@
   imports = [
     ../devices/laptop
     ../hardware/intel.nix
-    ../desktop/compositors/hyprland.nix
+    ../desktop/compositors/hyprland
     ../packages/lux-goodies/desktop-apps.nix
     ../packages/lux-goodies/modern-unix.nix
     ../users/offguiplay19

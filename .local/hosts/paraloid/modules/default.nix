@@ -4,7 +4,7 @@
     ../packages/lux-goodies/gaming.nix
     ../devices/laptop
     ../devices/tablet.nix
-    ../desktop/compositors/hyprland.nix
+    ../desktop/compositors/hyprland
     ../packages/lux-goodies/desktop-apps.nix
     ../packages/lux-goodies/modern-unix.nix
     ../users/luar
