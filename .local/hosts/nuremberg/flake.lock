@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792419485,
-        "narHash": "sha256-24AAG+KncWXg8nj/5XIyOCYWFTTxrqQ0Y1e/GpKjSu0=",
+        "lastModified": 1793015262,
+        "narHash": "sha256-ai9dnjbWnZ2szs2fdkyIrQJhnpEXMUYyifj+D1feQfU=",
         "owner": "DeprecatedLuar",
         "repo": "luxos",
-        "rev": "9d965643368d28d89aade5a68197451fe2c38d2c",
+        "rev": "166eb3ca51a0aa5cb9d58b18d4c5e0bb8989616c",
         "type": "github"
       },
       "original": {
